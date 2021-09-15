@@ -2,6 +2,8 @@ Welcome to the SpaceBook wiki!
 
 # SpaceBook Design Documents
 
+[Link to Live (not live yet)](https://github.com/MiDeshay/SpaceBook)
+
 * [Backend Routes](https://github.com/MiDeshay/SpaceBook/wiki/Backend-Routes)
 
 * [Database Schema](https://github.com/MiDeshay/SpaceBook/wiki/Database-Schema)
