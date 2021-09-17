@@ -29,7 +29,7 @@ Spacebook is a clone of the social media application Facebook in which users can
 ### 7. Search Users (08/03/21 1 Day)
 * Users can search for other users to see the user's profile
 
-### 7. Production ReadMe (08/04/21 0.5 Days)
+### 8. Production ReadMe (08/04/21 0.5 Days)
 
 
 
