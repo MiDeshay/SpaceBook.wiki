@@ -66,7 +66,7 @@
 | `user_id`       | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `update_at`     | datetime      | not null                       |
-* `likeable_id` is a polymorphic association which can reference either the 'posts' or `comments`
+* `likeable_id` is a polymorphic association which can reference either the `posts` or `comments`
 * `likeable_type` will determine wether the `posts` or `comments` table is referenced
 * belongs to a `user` referenced by `user_id`
 * index on `likeable_id`
