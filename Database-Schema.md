@@ -11,7 +11,6 @@
 | `work`            | string      |                           |
 | `school`          | string      |                           |
 | `gender`          | string      |                           |
-| `school`          | string      |                           |
 | `birthplace`      | string      |                           |
 | `password_digest` | string      | not null                  |
 | `session_token`   | string      | not null, indexed, unique |
