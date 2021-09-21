@@ -11,7 +11,7 @@
 * `/feed`
   * `LeftNavWidgets`
   * `RightNav`
-    *`SponsorsBlock`
+    * `SponsorsBlock`
     * `ContactsWidgets`
   * `Newsfeed`
     * `PostIndex` 
