@@ -17,7 +17,7 @@
     * `PostIndex` 
       * `PostIndexItem` 
         * `CommentsIndex`
-          *`CommentIndexItem`
+          * `CommentIndexItem`
 * `/users/:userId`
   * `Profile` 
     * `Header`
