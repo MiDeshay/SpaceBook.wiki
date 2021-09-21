@@ -30,7 +30,7 @@
     * `PostIndex` 
       * `PostIndexItem` 
         * `CommentsIndex`
-          *`CommentIndexItem`
+          * `CommentIndexItem`
 * `/users/:userId/edit`
   * `EditProfileForm`
 * `/posts/new`
