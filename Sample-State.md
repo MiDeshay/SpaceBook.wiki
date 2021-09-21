@@ -7,15 +7,8 @@
                firstName: 'Michael',
                lastName: 'Deshay',
                email: 'Michael_Deshay@alumni.baylor.edu'
+               friends: [22,23,24,26]
          }
-        },
-        friends: {
-             1: {
-                id: 1,
-                userId: 25,
-                friendId: [22,23,24,26]
-             }
-
         },
         posts: {
              1: {
