@@ -4,7 +4,7 @@
 | `id`              | integer     | primary key, not null     |
 | `first_name`      | string      | not null, indexed         |
 | `last_name`       | string      | not null, indexed         |
-| `email`           | string      | not null, unique          |
+| `email`           | string      | not null, indexed, unique |
 | `bio`             | string      |                           |
 | `birthday`        | date        |                           |
 | `location`        | string      |                           |
@@ -19,7 +19,7 @@
 * index on `first_name`
 * index on `last_name`
 * index on `session_token`, unique: true
-* `email`, unique: true
+* index on `email`, unique: true
 
 
 # `Friends`
@@ -87,3 +87,12 @@
 * index on `user_id`
 * index on `post_id`
 
+# `Friend Requests`
+| *column name*  | *data type* | *details*             |
+|----------------|-------------|-----------------------|
+| `id`           | integer     | not null, primary key |
+| `user_id`      | integer     | not null, foreign key |
+| `requested_id` | integer     | not null, foreign key |
+| `created_at`   | datetime    | not null              |
+| `update_at`    | datetime    | not null              |
+* `user` referenced by `user_id` has many `requested friendships with other users` referenced  by `requested_id`
