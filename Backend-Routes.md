@@ -17,7 +17,6 @@
 ### `friends`
 * `POST /api/friends` - adds a friend to user's friends
 * `GET /api/friends` - returns all the friends of the a user
-* `GET /api/friends/:id` - returns a specific friend of a user
 * `DELETE /api/friends/:id` - deletes a specific friend from the user's friend 
 
 ### `posts`
@@ -42,7 +41,6 @@
 ### `friend requests`
 * `POST /api/friend_request` - creates a new friend request 
 * `GET /api/friend_request` - returns all friend requests of a user
-* `GET /api/friend_request/:id` - returns a specific friend request of a user
 * `DELETE /api/friend_request/:id` - deletes a friend request
 
 
