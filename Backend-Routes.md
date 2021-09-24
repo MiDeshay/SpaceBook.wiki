@@ -38,9 +38,11 @@
 * `GET /api/likes` - returns all likes of a post or comment
 * `DELETE /api/likes/:id` - deletes a like of a post or comment
 
-### `friend requests`
+### `friend_requests`
 * `POST /api/friend_request` - creates a new friend request 
 * `GET /api/friend_request` - returns all friend requests of a user
 * `DELETE /api/friend_request/:id` - deletes a friend request
+
+
 
 
