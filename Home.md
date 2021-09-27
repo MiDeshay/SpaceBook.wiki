@@ -2,7 +2,7 @@ Welcome to the SpaceBook wiki!
 
 # SpaceBook Design Documents
 
-[Link to Live (not live yet)](https://spacebook1.herokuapp.com/#/)
+[Link to Live](https://spacebook1.herokuapp.com/#/)
 
 * [Backend Routes](https://github.com/MiDeshay/SpaceBook/wiki/Backend-Routes)
 
